@@ -1,0 +1,48 @@
+{
+  "mode": "full",
+  "cities": [
+    "lust",
+    "chicago"
+  ],
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024
+  ],
+  "tasks_per_run": 3000,
+  "policy_runs": 7488,
+  "tasks_across_policy_runs": 22464000,
+  "source_sha256": "99db0a08d3d79100bbae71bcad171c438d0d1ccdd57b0117c499ed4a70a8fbdc",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.16",
+  "engine": "C++17, -O3",
+  "profile_sha256": {
+    "lust": "00bc45fccb646624d2a7617749e810a33c49eda859db048e89e39f83a333aae5",
+    "chicago": "242233131bf7df3bee612e1048bc2f15eef96a8dcbb40fcc7e68e908c5eda4f7"
+  },
+  "output_sha256": {
+    "seed_metrics.csv": "baf676f48ea8d0611b72befcbdbb45990f745d2cc3f5151342b56e238d7ec952",
+    "class_metrics.csv": "859a1146e2e060b65fcb1a905ede3274914d4c73651807f81f8437e88526dde4"
+  }
+}

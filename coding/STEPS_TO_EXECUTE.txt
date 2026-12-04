@@ -1,0 +1,28 @@
+1. Place coding/ and results/ as siblings. Open a terminal in coding/.
+2. Use Python 3.12 for the exact numerical/plotting environment. Confirm a C++17 compiler:
+      python --version
+      g++ --version
+   On Windows a MinGW-w64 g++.exe on PATH or a clang++ toolchain works. The environment
+   variable CXX can name a compiler executable. No source downloads are needed.
+3. Run a quick implementation and accounting check:
+      python run_experiments.py --smoke
+   The verified quick outputs are in ../results/smoke/ and leave the full CSVs intact.
+4. Run the full, fixed design (24 seeds per city, 12 resource cells, 13 policies):
+      python run_experiments.py --jobs 4
+   To preserve supplied CSVs, reproduce independently:
+      python run_experiments.py --jobs 4 --out ../independent_reproduction
+5. Validate either output folder explicitly:
+      python verify_results.py ../results
+      python verify_results.py ../independent_reproduction
+   Independent reproduction should match the manifest SHA-256 checksums with the same
+   compiler and standard library. Different C++ library implementations can implement
+   distribution sampling differently even with identical seeds.
+6. Recreate figures and comparison tables:
+      python -m pip install -r dependencies.txt
+      python analyze.py --results ../results
+   Tables and figures are written to the results path supplied.
+7. For a smaller exploratory run in a separate folder:
+      python run_experiments.py --city lust --seeds 3 --tasks 1000 --out ../pilot_results
+   Such estimates are not the paper's frozen design.
+8. For optional provenance verification and source-data regeneration, see data/DATA_README.md.
+   Consult METHODS.md for the exact stochastic processes, policy parameters and metric definitions.

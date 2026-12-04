@@ -1,0 +1,33 @@
+{
+  "source": "LuST local DUA departure schedule",
+  "upstream": "https://github.com/lcodeca/LuSTScenario",
+  "revision": "5edb7ecb9ad196c39172b6eb95d19ed789f4b1a6",
+  "sha256_sources": {
+    "scenario/lust.net.xml": "6f5d76223cf14b797ae6267f13b23eb6c872d76adec1fb22a8569a806dc09341",
+    "scenario/DUARoutes/local.0.rou.xml": "d00d09ac2fca75a18ed5b07a570be5680a2df17e30bc7f31e44f434947ef4054",
+    "scenario/DUARoutes/local.1.rou.xml": "ed3a7d543d2b322a52904549771d1d21867b2cd744ecbdc457f1d68e1c5d512f",
+    "scenario/DUARoutes/local.2.rou.xml": "fa446f0bd1e6bf2e4755a91f82991116df9a9780bb69cbb5be9d18a44cdd3f99",
+    "LICENSE.md": "9a16c8681095f730e72ad6efe2b56c30a924552d4b6b6326868309749d64837b"
+  },
+  "time_bin_s": 300,
+  "duration_s": 86400,
+  "zones": 8,
+  "included_local_departures": 215526,
+  "outside_window": 0,
+  "retained_per_file": {
+    "local.0.rou.xml": 72000,
+    "local.1.rou.xml": 72000,
+    "local.2.rou.xml": 71526
+  },
+  "by_zone": [
+    12645,
+    27208,
+    41788,
+    6376,
+    26631,
+    39187,
+    41665,
+    20026
+  ],
+  "profile_sha256": "00bc45fccb646624d2a7617749e810a33c49eda859db048e89e39f83a333aae5"
+}

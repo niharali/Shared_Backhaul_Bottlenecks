@@ -1,0 +1,30 @@
+{
+  "source": "City of Chicago, Taxi Trips (2013\u20132023)",
+  "dataset_url": "https://data.cityofchicago.org/Transportation/Taxi-Trips-2013-2023-/wrvz-psew",
+  "api_query": "https://data.cityofchicago.org/resource/wrvz-psew.json?%24select=trip_start_timestamp%2Cpickup_centroid_latitude%2Cpickup_centroid_longitude%2Ccount%28%2A%29+as+count&%24where=trip_start_timestamp+%3E%3D+%272023-10-11T00%3A00%3A00%27+AND+trip_start_timestamp+%3C+%272023-10-12T00%3A00%3A00%27&%24group=trip_start_timestamp%2Cpickup_centroid_latitude%2Cpickup_centroid_longitude&%24order=trip_start_timestamp%2Cpickup_centroid_latitude%2Cpickup_centroid_longitude&%24limit=50000",
+  "city_license": "See Terms of Use",
+  "published_date_used": "2023-10-11",
+  "time_bin_s": 900,
+  "zones": 8,
+  "total_reported_trip_starts": 24298,
+  "missing_pickup_centroid": 632,
+  "outside_frame": 0,
+  "included_pickups": 23666,
+  "bounding_frame_west_south_east_north": [
+    -87.95,
+    41.64,
+    -87.5,
+    42.03
+  ],
+  "by_zone": [
+    0,
+    1018,
+    784,
+    587,
+    5451,
+    200,
+    15626,
+    0
+  ],
+  "profile_sha256": "242233131bf7df3bee612e1048bc2f15eef96a8dcbb40fcc7e68e908c5eda4f7"
+}
